@@ -11,24 +11,3 @@
     *`body-parser`: Interpretación de cuerpos de solicitudes en formato JSON [7]. 
     *`dotenv`: Gestión segura de variables de entorno [8].
     *`nodemon`: Recarga automática en entorno de desarrollo. 
-  
-### Estructura del Proyecto
-proyectof_backnode/ 
-├── src/ 
-│ ├── controllers/ 
-│ │ └── products.controller.js
-│ ├── data/ 
-│ │ └── data.js
-│ ├── middlewares/ 
-│ │ └── auth.middleware.js
-│ ├── models/ 
-│ │ └── products.models.js
-│ ├── routes/ 
-│ │ ├── auth.routes.js
-│ │ └── products.routes.js
-│ └── services/ 
-│ └── products.service.js
-├── .env
-├── .gitignore
-├── index.js
-└── package.json
