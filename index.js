@@ -1,8 +1,8 @@
 import express from "express";
 import cors from "cors";
-import rutasProductos from "./src/routes/products.routes.js";
-import bodyParser from "body-parser"; 
+import bodyParser from "body-parser";
 import dotenv from "dotenv";
+import rutasProductos from "./src/routes/products.routes.js";
 import rutasAuth from "./src/routes/auth.routes.js";
 
 dotenv.config();
