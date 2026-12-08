@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase": "^13.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "node": "^26.14.0"
+  },
+  "name": "proyectof_backnode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alex-c-u/ProyectoF_BackNODE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/alex-c-u/ProyectoF_BackNODE/issues"
+  },
+  "homepage": "https://github.com/alex-c-u/ProyectoF_BackNODE#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
