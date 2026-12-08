@@ -2,7 +2,7 @@
 
  Bienvenido al repositorio del proyecto Final de Backend en Node.js. Esta es una API RESTful modular y escalable construida con Express, estructurada bajo una arquitectura en capas (Rutas, Controladores, Servicios y Modelos) [1-3] y conectada a una base de datos no relacional en la nube mediante Firebase Firestore [4, 5].
  --- 
- ###  Tecnologías Utilizadas 
+ ##  Tecnologías Utilizadas 
  Entorno de ejecución: [Node.js](https://nodejs.org/) (ESModules `"type": "module"`)  
  Framework Web: [Express.js]([suspicious link removed]) 
  Base de Datos en la Nube: [Firebase Firestore](https://firebase.google.com/docs/firestore) [4, 5]  
